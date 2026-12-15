@@ -1,2 +1,1 @@
-welcome to citi corp - praga, pushparaj,agalya,abarna,arumugam,usha
-git reset --mixed command testing
+git restore comamnd testing
